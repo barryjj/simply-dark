@@ -177,3 +177,14 @@ img.HSQWw9HUAP6jtA2OZjS-u ~ img._3_IUVzR9tpG_JKEjhwXEAb {
   color: #ffffff !important;
   box-shadow: none !important;
 }
+
+/* ===== TOP BAR GAP ===== */
+
+/* Valve moved .Alert out of .BottomBar and into .BottomBarContainer, which
+ * killed TopBar.css:51's `.BottomBar .Alert` hide rule. The alerts collapse to
+ * height:0 but keep their full text width, and .BottomBarContainer is
+ * absolutely positioned so it shrink-wraps to that width - shoving the three
+ * buttons left, away from the bullhorn. Re-hide them at their new location. */
+body .BottomBarContainer .Alert {
+    display: none !important;
+}
